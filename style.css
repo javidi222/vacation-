@@ -13,14 +13,15 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #fff8f0;
+    background-color: #f5f9fc;
     color: #333;
 }
+
 
 /* Navigation Bar */
 
 header {
-    background-color: #5b176e;
+    background-color: #063b5c;
     color: white;
     padding: 20px;
     display: flex;
@@ -45,15 +46,18 @@ nav a:hover {
     color: #ffd166;
 }
 
+
 /* Home Section */
 
 .hero {
-    min-height: 450px;
-    background: linear-gradient(
-        rgba(30, 0, 50, 0.65),
-        rgba(30, 0, 50, 0.65)
+    min-height: 480px;
+
+    background:
+    linear-gradient(
+        rgba(0, 30, 60, 0.55),
+        rgba(0, 30, 60, 0.55)
     ),
-    url("https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=1400");
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1400");
 
     background-size: cover;
     background-position: center;
@@ -61,6 +65,7 @@ nav a:hover {
     display: flex;
     justify-content: center;
     align-items: center;
+
     text-align: center;
     color: white;
     padding: 40px 20px;
@@ -72,21 +77,23 @@ nav a:hover {
 }
 
 .hero-content p {
-    font-size: 20px;
+    font-size: 19px;
     margin-bottom: 30px;
     line-height: 1.6;
 }
 
 .btn {
-    background-color: #ffd166;
-    color: #5b176e;
+    display: inline-block;
+    background-color: #ffb703;
+    color: #063b5c;
+    padding: 14px 28px;
     text-decoration: none;
-    padding: 14px 25px;
     border-radius: 30px;
     font-weight: bold;
 }
 
-/* Festival Section */
+
+/* Common Section Styling */
 
 section {
     padding: 60px 20px;
@@ -94,114 +101,137 @@ section {
 }
 
 section h2 {
+    color: #063b5c;
     font-size: 32px;
-    color: #5b176e;
-    margin-bottom: 15px;
+    margin-bottom: 25px;
 }
 
 .subtitle {
-    margin-bottom: 35px;
     color: #666;
+    margin-bottom: 30px;
 }
 
-.festival-container {
+
+/* Destination and Hotel Cards */
+
+.card-container {
     display: grid;
+
     grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
+    repeat(auto-fit, minmax(250px, 1fr));
 
     gap: 25px;
+
     max-width: 1100px;
     margin: auto;
 }
 
-/* Festival Cards */
-
-.festival-card {
+.card {
     background-color: white;
-    border-radius: 15px;
+    border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+
     padding-bottom: 25px;
+
     transition: transform 0.3s;
 }
 
-.festival-card:hover {
+.card:hover {
     transform: translateY(-8px);
 }
 
-.festival-card img {
+.card img {
     width: 100%;
     height: 200px;
     object-fit: cover;
 }
 
-.festival-card h3 {
-    color: #a83279;
-    font-size: 25px;
-    margin: 20px;
+.card h3 {
+    color: #087e8b;
+    margin: 20px 10px 12px;
+    font-size: 23px;
 }
 
-.festival-card p {
-    padding: 0 20px;
-    line-height: 1.6;
+.card p {
+    padding: 8px 18px;
+    line-height: 1.5;
 }
 
-.festival-card button,
-.greeting button {
-    background-color: #a83279;
+.card button {
+    background-color: #087e8b;
     color: white;
     border: none;
-    padding: 12px 20px;
+    padding: 12px 25px;
+    margin-top: 12px;
     border-radius: 25px;
-    margin-top: 20px;
     cursor: pointer;
-    font-size: 15px;
 }
 
-.festival-card button:hover,
-.greeting button:hover {
-    background-color: #5b176e;
+.card button:hover {
+    background-color: #063b5c;
 }
 
-/* Gallery Section */
 
-.gallery {
-    background-color: #f5e5f5;
+/* Packages Section */
+
+.packages {
+    background-color: #e8f4fa;
 }
 
-.gallery-container {
+.package-container {
     display: grid;
+
     grid-template-columns:
-        repeat(auto-fit, minmax(220px, 1fr));
+    repeat(auto-fit, minmax(230px, 1fr));
 
-    gap: 20px;
+    gap: 25px;
+
     max-width: 1000px;
-    margin: 30px auto 0;
+    margin: auto;
 }
 
-.gallery-container img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
+.package-card {
+    background-color: white;
+    padding: 30px 20px;
     border-radius: 12px;
-    transition: transform 0.3s;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
 
-.gallery-container img:hover {
-    transform: scale(1.04);
+.package-card h3 {
+    color: #087e8b;
+    font-size: 23px;
+    margin-bottom: 18px;
 }
 
-/* Greeting Section */
-
-.greeting {
-    background-color: #fff0d4;
+.package-card h2 {
+    color: #ff8c00;
+    font-size: 30px;
 }
 
-.greeting p {
-    font-size: 18px;
-    margin-top: 15px;
-    line-height: 1.6;
+.package-card p {
+    margin: 15px 0;
 }
+
+.package-card button {
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.package-card button:hover {
+    background-color: #063b5c;
+}
+
+.featured {
+    border: 3px solid #ffb703;
+}
+
 
 /* Contact Section */
 
@@ -214,15 +244,17 @@ section h2 {
     line-height: 1.6;
 }
 
+
 /* Footer */
 
 footer {
-    background-color: #35103f;
+    background-color: #063b5c;
     color: white;
     text-align: center;
     padding: 25px;
     line-height: 1.8;
 }
+
 
 /* Mobile Responsive Design */
 
@@ -243,10 +275,11 @@ footer {
     }
 
     .hero-content p {
-        font-size: 17px;
+        font-size: 16px;
     }
 
     section h2 {
-        font-size: 27px;
+        font-size: 26px;
     }
+
 }

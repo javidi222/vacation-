@@ -1,45 +1,35 @@
 
-// Festival Celebration Messages
+// Explore Destination Function
 
-function showFestival(festival) {
+function explorePlace(place) {
 
-    if (festival === "Diwali") {
-
-        alert("🪔 Happy Diwali! May your life shine with happiness and light!");
-
-    }
-
-    else if (festival === "Christmas") {
-
-        alert("🎄 Merry Christmas! Wishing you love, joy and peace!");
-
-    }
-
-    else if (festival === "Ramzan") {
-
-        alert("🌙 Ramadan Mubarak! Wishing you peace, kindness and blessings!");
-
-    }
-
-}
-
-
-// Festival Wishes Button
-
-function changeGreeting() {
-
-    const wishes = [
-        "🪔 Happy Diwali! May your life be filled with light and happiness!",
-        "🎄 Merry Christmas! May your celebrations be full of joy!",
-        "🌙 Ramadan Mubarak! May peace and kindness fill your heart!",
-        "🎉 Happy Celebrations! Spread love, happiness and unity!"
-    ];
-
-    const randomNumber = Math.floor(
-        Math.random() * wishes.length
+    alert(
+        "Welcome to " + place +
+        "! 🌍 Get ready for your dream vacation!"
     );
 
-    document.getElementById("message").textContent =
-        wishes[randomNumber];
+}
+
+
+// Book Vacation Package Function
+
+function bookPackage(packageName) {
+
+    alert(
+        "Thank you for choosing our " +
+        packageName +
+        "! ✈️ Our travel team will help you plan your trip."
+    );
 
 }
+
+
+// Welcome Message When Website Opens
+
+window.onload = function() {
+
+    console.log(
+        "Welcome to Dream Travels Website!"
+    );
+
+};

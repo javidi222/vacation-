@@ -1,11 +1,12 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Festival World</title>
+    <title>Dream Vacation Planner</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,105 +14,115 @@
 <body>
 
     <!-- Navigation Bar -->
+
     <header>
-        <h1>🎉 Festival World</h1>
+        <h1>✈ Dream Travels</h1>
 
         <nav>
             <a href="#home">Home</a>
-            <a href="#festivals">Festivals</a>
-            <a href="#gallery">Gallery</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#packages">Packages</a>
+            <a href="#hotels">Hotels</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
+
     <!-- Home Section -->
+
     <section id="home" class="hero">
 
         <div class="hero-content">
-            <h2>Celebrate Every Moment!</h2>
+
+            <h2>Explore Your Dream Destination</h2>
 
             <p>
-                Discover the joy, traditions and beauty
-                of festivals around the world.
+                Discover beautiful places, amazing hotels
+                and unforgettable holiday experiences.
             </p>
 
-            <a href="#festivals" class="btn">
-                Explore Festivals
+            <a href="#destinations" class="btn">
+                Explore Now
             </a>
+
         </div>
 
     </section>
 
-    <!-- Festival Section -->
-    <section id="festivals">
 
-        <h2>Our Beautiful Festivals</h2>
+    <!-- Destinations Section -->
+
+    <section id="destinations">
+
+        <h2>Popular Holiday Destinations</h2>
 
         <p class="subtitle">
-            Explore the happiness of different celebrations.
+            Choose your favourite destination for your next holiday.
         </p>
 
-        <div class="festival-container">
+        <div class="card-container">
 
-            <!-- Diwali -->
-            <div class="festival-card">
+            <!-- Maldives -->
+
+            <div class="card">
 
                 <img
-                    src="https://images.unsplash.com/photo-1604608672516-7e4f6e8a5f7a?w=600"
-                    alt="Diwali celebration">
+                    src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600"
+                    alt="Maldives">
 
-                <h3>🪔 Diwali</h3>
+                <h3>🏝 Maldives</h3>
 
                 <p>
-                    Diwali is the festival of lights.
-                    People decorate their homes with diyas,
-                    colourful rangolis and lights.
+                    Enjoy beautiful beaches, clear blue water
+                    and relaxing island resorts.
                 </p>
 
-                <button onclick="showFestival('Diwali')">
-                    Celebrate Diwali
+                <button onclick="explorePlace('Maldives')">
+                    Explore
                 </button>
 
             </div>
 
-            <!-- Christmas -->
-            <div class="festival-card">
+
+            <!-- Switzerland -->
+
+            <div class="card">
 
                 <img
-                    src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600"
-                    alt="Christmas celebration">
+                    src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600"
+                    alt="Switzerland">
 
-                <h3>🎄 Christmas</h3>
+                <h3>🏔 Switzerland</h3>
 
                 <p>
-                    Christmas celebrates joy, love and peace.
-                    People decorate Christmas trees,
-                    exchange gifts and enjoy celebrations.
+                    Experience stunning mountains,
+                    snow-covered landscapes and nature.
                 </p>
 
-                <button onclick="showFestival('Christmas')">
-                    Celebrate Christmas
+                <button onclick="explorePlace('Switzerland')">
+                    Explore
                 </button>
 
             </div>
 
-            <!-- Ramzan -->
-            <div class="festival-card">
+
+            <!-- Paris -->
+
+            <div class="card">
 
                 <img
-                    src="https://images.unsplash.com/photo-1519817650390-64a93db51149?w=600"
-                    alt="Ramzan celebration">
+                    src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600"
+                    alt="Paris">
 
-                <h3>🌙 Ramzan</h3>
+                <h3>🗼 Paris</h3>
 
                 <p>
-                    Ramadan is a special month of fasting,
-                    prayer, kindness and helping others.
-                    Families come together for Iftar.
+                    Discover the Eiffel Tower,
+                    beautiful streets and famous attractions.
                 </p>
 
-                <button onclick="showFestival('Ramzan')">
-                    Celebrate Ramzan
+                <button onclick="explorePlace('Paris')">
+                    Explore
                 </button>
 
             </div>
@@ -120,70 +131,167 @@
 
     </section>
 
-    <!-- Gallery Section -->
-    <section id="gallery" class="gallery">
 
-        <h2>Festival Gallery</h2>
+    <!-- Packages Section -->
 
-        <div class="gallery-container">
+    <section id="packages" class="packages">
 
-            <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600"
-                 alt="Festival decorations">
+        <h2>Our Vacation Packages</h2>
 
-            <img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?w=600"
-                 alt="Festival lights">
+        <div class="package-container">
 
-            <img src="https://images.unsplash.com/photo-1604608672516-7e4f6e8a5f7a?w=600"
-                 alt="Festival celebration">
+            <div class="package-card">
+
+                <h3>Basic Package</h3>
+
+                <h2>₹15,000</h2>
+
+                <p>3 Days / 2 Nights</p>
+
+                <p>✔ Hotel Accommodation</p>
+
+                <p>✔ Breakfast</p>
+
+                <p>✔ Sightseeing</p>
+
+                <button onclick="bookPackage('Basic Package')">
+                    Book Now
+                </button>
+
+            </div>
+
+
+            <div class="package-card featured">
+
+                <h3>Premium Package</h3>
+
+                <h2>₹30,000</h2>
+
+                <p>5 Days / 4 Nights</p>
+
+                <p>✔ Luxury Hotel</p>
+
+                <p>✔ Breakfast and Dinner</p>
+
+                <p>✔ Guided Tours</p>
+
+                <button onclick="bookPackage('Premium Package')">
+                    Book Now
+                </button>
+
+            </div>
+
+
+            <div class="package-card">
+
+                <h3>Luxury Package</h3>
+
+                <h2>₹50,000</h2>
+
+                <p>7 Days / 6 Nights</p>
+
+                <p>✔ 5 Star Hotel</p>
+
+                <p>✔ All Meals</p>
+
+                <p>✔ Private Sightseeing</p>
+
+                <button onclick="bookPackage('Luxury Package')">
+                    Book Now
+                </button>
+
+            </div>
 
         </div>
 
     </section>
 
-    <!-- Greeting Section -->
-    <section class="greeting">
 
-        <h2>Spread Happiness!</h2>
+    <!-- Hotels Section -->
 
-        <p id="message">
-            Festivals bring people together.
-            Let's celebrate happiness and unity!
-        </p>
+    <section id="hotels">
 
-        <button onclick="changeGreeting()">
-            Get Festival Wishes
-        </button>
+        <h2>Popular Hotels & Resorts</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600"
+                    alt="Luxury Resort">
+
+                <h3>Luxury Beach Resort</h3>
+
+                <p>Enjoy a peaceful stay near the beautiful beach.</p>
+
+                <p>Starting from ₹8,000 / night</p>
+
+            </div>
+
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600"
+                    alt="Mountain Hotel">
+
+                <h3>Mountain View Hotel</h3>
+
+                <p>Relax with amazing mountain views and fresh air.</p>
+
+                <p>Starting from ₹5,000 / night</p>
+
+            </div>
+
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600"
+                    alt="Luxury Hotel">
+
+                <h3>Grand Luxury Hotel</h3>
+
+                <p>Experience comfort and premium hospitality.</p>
+
+                <p>Starting from ₹10,000 / night</p>
+
+            </div>
+
+        </div>
 
     </section>
+
 
     <!-- Contact Section -->
+
     <section id="contact" class="contact">
 
-        <h2>About Festival World</h2>
+        <h2>Contact Us</h2>
 
-        <p>
-            Our website celebrates different festivals,
-            cultures, traditions and happiness.
-            Let's respect every celebration!
-        </p>
+        <p>Plan your next dream holiday with us!</p>
 
-        <p>Email: festivalworld@example.com</p>
+        <p>Email: dreamtravels@example.com</p>
+
+        <p>Phone: +91 9876543210</p>
 
     </section>
 
+
     <!-- Footer -->
+
     <footer>
 
-        <p>
-            © 2026 Festival World.
-            All Rights Reserved.
-        </p>
+        <p>© 2026 Dream Travels. All Rights Reserved.</p>
 
-        <p>Made with ❤️ using HTML, CSS and JavaScript</p>
+        <p>Explore More. Travel More. Dream More!</p>
 
     </footer>
+
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
