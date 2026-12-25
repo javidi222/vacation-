@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Festival World</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1>🎉 Festival World</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#festivals">Festivals</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <h2>Celebrate Every Moment!</h2>
+
+            <p>
+                Discover the joy, traditions and beauty
+                of festivals around the world.
+            </p>
+
+            <a href="#festivals" class="btn">
+                Explore Festivals
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Festival Section -->
+    <section id="festivals">
+
+        <h2>Our Beautiful Festivals</h2>
+
+        <p class="subtitle">
+            Explore the happiness of different celebrations.
+        </p>
+
+        <div class="festival-container">
+
+            <!-- Diwali -->
+            <div class="festival-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1604608672516-7e4f6e8a5f7a?w=600"
+                    alt="Diwali celebration">
+
+                <h3>🪔 Diwali</h3>
+
+                <p>
+                    Diwali is the festival of lights.
+                    People decorate their homes with diyas,
+                    colourful rangolis and lights.
+                </p>
+
+                <button onclick="showFestival('Diwali')">
+                    Celebrate Diwali
+                </button>
+
+            </div>
+
+            <!-- Christmas -->
+            <div class="festival-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600"
+                    alt="Christmas celebration">
+
+                <h3>🎄 Christmas</h3>
+
+                <p>
+                    Christmas celebrates joy, love and peace.
+                    People decorate Christmas trees,
+                    exchange gifts and enjoy celebrations.
+                </p>
+
+                <button onclick="showFestival('Christmas')">
+                    Celebrate Christmas
+                </button>
+
+            </div>
+
+            <!-- Ramzan -->
+            <div class="festival-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519817650390-64a93db51149?w=600"
+                    alt="Ramzan celebration">
+
+                <h3>🌙 Ramzan</h3>
+
+                <p>
+                    Ramadan is a special month of fasting,
+                    prayer, kindness and helping others.
+                    Families come together for Iftar.
+                </p>
+
+                <button onclick="showFestival('Ramzan')">
+                    Celebrate Ramzan
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+
+        <h2>Festival Gallery</h2>
+
+        <div class="gallery-container">
+
+            <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600"
+                 alt="Festival decorations">
+
+            <img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?w=600"
+                 alt="Festival lights">
+
+            <img src="https://images.unsplash.com/photo-1604608672516-7e4f6e8a5f7a?w=600"
+                 alt="Festival celebration">
+
+        </div>
+
+    </section>
+
+    <!-- Greeting Section -->
+    <section class="greeting">
+
+        <h2>Spread Happiness!</h2>
+
+        <p id="message">
+            Festivals bring people together.
+            Let's celebrate happiness and unity!
+        </p>
+
+        <button onclick="changeGreeting()">
+            Get Festival Wishes
+        </button>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+
+        <h2>About Festival World</h2>
+
+        <p>
+            Our website celebrates different festivals,
+            cultures, traditions and happiness.
+            Let's respect every celebration!
+        </p>
+
+        <p>Email: festivalworld@example.com</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Festival World.
+            All Rights Reserved.
+        </p>
+
+        <p>Made with ❤️ using HTML, CSS and JavaScript</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
